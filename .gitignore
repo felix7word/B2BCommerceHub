@@ -1,0 +1,37 @@
+# Dependencies
+/vendor
+
+# Laravel
+.env
+.env.local
+.env.development.local
+.env.testing.local
+.env.production.local
+
+# Logs
+/storage/logs/*.log
+
+# Cache
+/storage/cache
+/bootstrap/cache
+
+# Uploads
+/storage/app/public
+
+# IDE
+/.idea
+/.vscode
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+/docker-compose.override.yml
+
+# Testing
+/phpunit.xml
+
+# Node
+/node_modules
+/package-lock.json
